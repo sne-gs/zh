@@ -10,24 +10,24 @@ good for pairing with htmx or fixi for dynamic content
 
 ```zig
 
-fn btn(writer: *zui.FixedWriter, label: []const u8, action: Action) void {
-    const btn = zui.element(writer, "button", .{
+fn btn(writer: *zh.FixedWriter, label: []const u8, action: Action) void {
+    const btn = zh.element(writer, "button", .{
         .hx_post = "_action/clicked",
         .hx_swap = "outerHTML",
     });
     defer btn.close();
-    zui.text(writer, label);
+    zh.text(writer, label);
 }
 
 
 // usage
 
-fn app(writer: *zui.FixedWriter) void {
+fn app(writer: *zh.FixedWriter) void {
     {
-        const div = zui.element(writer, "div", .{ .class = "container" });
+        const div = zh.element(writer, "div", .{ .class = "container" });
         defer div.close();
         {
-            const span = zui.element(writer, "span", .{});
+            const span = zh.element(writer, "span", .{});
             defer span.close();
             btn(writer, "Hello!", .click);
         }
