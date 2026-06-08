@@ -8,9 +8,9 @@ good for pairing with htmx or fixi for dynamic content
 
 ## example
 
-// button component
-
 ```zig
+
+// button component
 
 fn btn(writer: *zh.FixedWriter, label: []const u8, action: Action) void {
     const btn = zh.element(writer, "button", .{
