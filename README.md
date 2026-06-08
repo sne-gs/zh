@@ -6,7 +6,9 @@ use with any server
 
 good for pairing with htmx or fixi for dynamic content
 
-## example button component
+## example
+
+// button component
 
 ```zig
 
